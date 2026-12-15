@@ -9,3 +9,6 @@ dependencies:
   - openpyxl
   - ipykernel
   - papermill
+  - scipy
+  - statsmodels
+  - matplotlib
